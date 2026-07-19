@@ -51,7 +51,7 @@ from datetime import datetime
 #         return f"Mock weather from agent.py: No data for {city}."
 
 # root_agent = Agent(
-#     model="gemini-1.5-flash-latest",
+#     model="gemini-2.5-flash",
 #     name="weather_root_agent_from_module",
 #     instruction="You are a helpful weather assistant. Use your tools. Today is May 15, 2025. Context: Boralesgamuwa, Sri Lanka.",
 #     description="Provides weather info, defined in a separate module.",

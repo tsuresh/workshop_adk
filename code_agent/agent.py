@@ -8,7 +8,7 @@ from google.genai import types # For creating the message content
 
 # --- 1. Define Sub-Agents for Each Pipeline Stage ---
 
-GEMINI_MODEL="gemini-1.5-flash-latest"
+GEMINI_MODEL="gemini-2.5-flash"
 
 # Code Writer Agent
 # Takes the initial specification (from user query) and writes code.
