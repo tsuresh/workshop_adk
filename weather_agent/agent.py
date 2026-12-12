@@ -24,7 +24,7 @@ def get_weather(city: str) -> str:
 
 # --- Step 2: Define the Agent ---
 root_agent = Agent(
-    model="gemini-2.5-flash",
+    model="gemini-3.8-flash",
     name="interactive_weather_agent_final",
     instruction=(
         "You are a friendly and concise weather assistant. Today is May 15, 2025. "
